@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects | Nithyashree</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+<canvas id="starfield"></canvas>
+
+<header>
+  <nav class="navbar">
+    <div class="logo"><em>N</em>ithyashree</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+    </ul>
+    <a href="mailto:nithyashreevs11@gmail.com" class="nav-cta">Get in touch</a>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+  </nav>
+</header>
+
+<section class="projects">
+  <h2 class="section-title">My <em>Projects</em></h2>
+
+  <div class="projects-grid">
+
+    <div class="project-card">
+      <div class="project-img-wrap">
+        <div class="project-img-bg p1-bg"></div>
+        <span class="project-num">01</span>
+        
+      </div>
+      <div class="project-body">
+        <h3>My Music Mix</h3>
+        <p>A web application that connects to a user’s Spotify account and visualizes their listening habits. It displays top artists, top tracks, and recently played songs using interactive charts and a clean user interface, providing insights into personal music preferences.</p>
+        <div class="tech-stack">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JAVASCRIPT</span>
+            <span>SPOTIFY API</span>
+            <span>OAUTH 2.0</span>
+            <span>CHART.JS</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-img-wrap">
+        <div class="project-img-bg p2-bg"></div>
+        <span class="project-num">02</span>
+      </div>
+      <div class="project-body">
+        <h3>Autonomous Maze Solver Bot</h3>
+        <p>
+            Designed and built an autonomous robot capable of navigating and solving a physical maze using sensors and pathfinding logic to reach the destination efficiently.
+        </p>
+        <div class="tech-stack">
+            <span>ARDUINO</span>
+            <span>C++</span>
+            <span>IR SENSORS</span>
+            <span>EMBEDDED SYSTEMS</span>
+            <span>ALGORITHMS</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-img-wrap">
+        <div class="project-img-bg p3-bg"></div>
+        <span class="project-num">03</span>
+      </div>
+      <div class="project-body">
+        <h3>Weather App</h3>
+        <p>
+            A web application that fetches real-time weather data for any city, displaying temperature, humidity, and conditions using an external API.
+        </p>
+        <div class="tech-stack">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JAVASCRIPT</span>
+            <span>OPEN WEATHER API</span>
+        </div>
+      </div>
+    </div>
+
+
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <span class="logo"><em>N</em>ithyashree</span>
+    </div>
+    <div class="footer-connect">
+      <h4>Let's Connect</h4>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/nithyashree-v-suresh-aa391b356" class="footer-link"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+        <a href="https://github.com/nithyaaaaaaa" class="footer-link"><i class="fab fa-github"></i> GitHub</a>
+        <a href="mailto:nithyashreevs11.com" class="footer-link"><i class="fas fa-envelope"></i> nithyashreevs11@gmail.com</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+
+
+    <p>© 2026 Nithyashree</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+<style>
+.tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tech-stack span {
+    border: 1px solid rgba(255,255,255,0.2);
+    color: #cbd5f5;
+    padding: 6px 12px;
+    font-size: 11px;
+    border-radius: 8px;
+    letter-spacing: 1px;
+}
+
+.p1-bg {
+    background-image: url('https://cdn.pixabay.com/photo/2016/10/22/00/15/spotify-1759471_1280.jpg');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px 20px 0 0;
+}
+
+.p2-bg {
+    background-image: url('bot.jpeg');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px 20px 0 0;
+}
+
+.p3-bg {
+    background-image: url('data:image/jpeg;base64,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');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px 20px 0 0;
+}
+
+.project-img-bg {
+    position: relative;
+}
+
+.project-img-bg::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.2), rgba(10,15,30,0.9));
+    border-radius: 20px 20px 0 0;
+}
+</style>
+
